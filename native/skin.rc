@@ -1,0 +1,23 @@
+100 RCDATA "../skin/awake.png"
+101 RCDATA "../skin/sleep1.png"
+102 RCDATA "../skin/sleep2.png"
+103 RCDATA "../skin/right1.png"
+104 RCDATA "../skin/right2.png"
+105 RCDATA "../skin/downright1.png"
+106 RCDATA "../skin/downright2.png"
+107 RCDATA "../skin/down1.png"
+108 RCDATA "../skin/down2.png"
+109 RCDATA "../skin/downleft1.png"
+110 RCDATA "../skin/downleft2.png"
+111 RCDATA "../skin/left1.png"
+112 RCDATA "../skin/left2.png"
+113 RCDATA "../skin/upleft1.png"
+114 RCDATA "../skin/upleft2.png"
+115 RCDATA "../skin/up1.png"
+116 RCDATA "../skin/up2.png"
+117 RCDATA "../skin/upright1.png"
+118 RCDATA "../skin/upright2.png"
+
+1 ICON "cat.ico"
+
+
