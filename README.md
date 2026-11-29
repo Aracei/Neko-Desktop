@@ -6,7 +6,7 @@
 
 <p align="center"><img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-0078D4"> <img alt="Linux X11" src="https://img.shields.io/badge/Linux-X11%20preview-333333"></p>
 
-<p align="center"><a href="https://github.com/Aracei/Neko-Desktop/releases/latest">Скачать релиз</a> · <a href="https://github.com/Aracei/Black-Kitty-OBS">Black Kitty для OBS</a></p>
+<p align="center"><a href="https://github.com/Aracei/Neko-Desktop/releases/latest">Скачать релиз</a> · <a href="https://github.com/Aracei/Black-Kitty-OBS">Black Kitty для OBS</a> · <a href="https://t.me/cat_headphone">Telegram</a></p>
 
 ## Запуск
 
@@ -40,4 +40,7 @@
 
 Используются Win32 и GDI+. Кадры кэшируются для выбранного размера. При простое обновления происходят реже, а неподвижный кадр повторно не рисуется.
 
+## Канал автора
+
+[Котовасия · @cat_headphone](https://t.me/cat_headphone) — Telegram-канал Aracei.
 
